@@ -1,0 +1,10 @@
+{
+  "format_version": 1,
+  "id": "io.github.realzel.busydandy",
+  "name": "BusyDandy",
+  "version": "1.0.0",
+  "api_version": "27.9.0",
+  "description": "Six original 8-bit arcade shorts for BUSY Bar.",
+  "author": "RealZel",
+  "heap_size_kib": 256
+}
